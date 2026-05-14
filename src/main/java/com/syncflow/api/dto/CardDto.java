@@ -8,6 +8,7 @@ import lombok.Getter;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.List;
+import com.fasterxml.jackson.annotation.JsonFormat;
 
 public class CardDto {
 
@@ -32,10 +33,14 @@ public class CardDto {
         @Size(max = 100)
         private String assignee;
 
+        @JsonFormat(pattern = "yyyy-MM-dd")
         private LocalDate startDate;
+
+        @JsonFormat(pattern = "yyyy-MM-dd")
         private LocalDate dueDate;
+
         private List<LabelRequest> labels;
-    }
+}
 
     @Getter
     public static class MoveRequest {
