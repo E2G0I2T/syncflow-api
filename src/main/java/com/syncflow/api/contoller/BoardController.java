@@ -49,8 +49,6 @@ public class BoardController {
         return ResponseEntity.noContent().build();
     }
 
-    // ── 카드 API ────────────────────────────────────────────────────────────
-
     @PostMapping("/{boardId}/cards")
     public ResponseEntity<CardDto.CardResponse> createCard(
             @AuthenticationPrincipal UserDetails user,

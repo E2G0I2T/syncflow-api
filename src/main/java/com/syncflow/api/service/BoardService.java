@@ -23,7 +23,7 @@ public class BoardService {
     private final BoardColumnRepository boardColumnRepository;
     private final UserRepository        userRepository;
 
-    // 기본 컬럼 4개 정의
+    // 기본 컬럼 4개
     private static final String[][] DEFAULT_COLUMNS = {
         {"todo",    "할 일 📝",   "0"},
         {"doing",   "진행 중 🚀", "1"},
@@ -90,8 +90,6 @@ public class BoardService {
         checkOwner(board, email);
         boardRepository.delete(board);
     }
-
-    // ── 헬퍼 ────────────────────────────────────────────────────────────────
 
     private User getUser(String email) {
         return userRepository.findByEmail(email)

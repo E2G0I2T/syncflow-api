@@ -19,7 +19,7 @@ public class CardDto {
         private String title;
 
         @NotBlank
-        private String columnKey;  // "todo" | "doing" | "done" | "archive"
+        private String columnKey;
     }
 
     @Getter
@@ -45,10 +45,10 @@ public class CardDto {
     @Getter
     public static class MoveRequest {
         @NotBlank
-        private String columnKey;   // 이동할 컬럼
+        private String columnKey;
 
         @NotNull
-        private Integer position;   // 컬럼 내 순서
+        private Integer position;
     }
 
     @Getter

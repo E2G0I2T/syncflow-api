@@ -24,7 +24,6 @@ public class Card {
     @Column(nullable = false, length = 200)
     private String title;
 
-    // 리치 텍스트 HTML
     @Column(columnDefinition = "TEXT")
     private String description;
 

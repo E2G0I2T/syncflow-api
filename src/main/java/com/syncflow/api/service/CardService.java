@@ -94,8 +94,6 @@ public class CardService {
         cardRepository.delete(card);
     }
 
-    // ── 헬퍼 ────────────────────────────────────────────────────────────────
-
     private Board getBoard(Long boardId, String email) {
         Board board = boardRepository.findByIdWithColumns(boardId)
                 .orElseThrow(() -> new IllegalArgumentException("보드를 찾을 수 없습니다."));
